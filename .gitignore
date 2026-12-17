@@ -1,0 +1,23 @@
+# --- Archivos compilados de Java ---
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# --- Carpetas de compilación y distribución ---
+build/
+dist/
+target/
+.gradle/
+
+# --- Configuración privada de Apache NetBeans ---
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# --- Archivos del sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
